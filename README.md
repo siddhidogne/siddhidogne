@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi there, I'm Siddhi Dogne! 👋
 
-<!--
-**siddhidogne/siddhidogne** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🎓 About Me
+- *Branch:* Computer Science and Engineering
+- *Current Year:* 1st Year
+- *Academic Focus:* Exploring the foundations of software development and problem-solving.
 
-Here are some ideas to get you started:
+### 🚀 My Goal
+I am passionate about technology and hope to learn how Artificial Intelligence and Machine Learning can be used to solve real-world problems and build intelligent systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Languages and Tools
+- Currently learning: C/C++, Python and Data Structures.
+
+---
+“The best way to predict the future is to invent it.”
